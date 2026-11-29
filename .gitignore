@@ -1,5 +1,4 @@
 /package-lock.json
-/SourceCodePortofolio
 .env
 .env.*
 !.env.example
